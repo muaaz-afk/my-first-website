@@ -1,0 +1,20 @@
+/* Puray page ki basic styling */
+body {
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+/* Headings ka style */
+h1 {link rel=stylesheet" href="style.css">
+    color: #007bff;
+    text-align: center;
+}
+
+/* Links ya buttons ka style */
+a {
+    color: #28a745;
+    text-decoration: none;
+}
